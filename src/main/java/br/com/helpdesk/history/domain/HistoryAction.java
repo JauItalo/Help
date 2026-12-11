@@ -1,0 +1,14 @@
+package br.com.helpdesk.history.domain;
+
+public enum HistoryAction {
+    TICKET_CREATED,
+    STATUS_CHANGED,
+    ASSIGNEE_CHANGED,
+    CATEGORY_CHANGED,
+    PRIORITY_CHANGED,
+    SOLUTION_REGISTERED,
+    COMMENT_ADDED,
+    ATTACHMENT_ADDED,
+    TICKET_RATED,
+    TICKET_REOPENED
+}

@@ -1,0 +1,9 @@
+target/
+.idea/
+*.iml
+.vscode/
+.env
+uploads/
+*.log
+env.cmd
+.github/modernize/
